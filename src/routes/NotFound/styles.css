@@ -1,0 +1,11 @@
+.not-found {
+  background-color: var(--color-bg-secundary);
+  min-height: calc(100vh - 80px);
+  padding: 30px 0;
+}
+
+.not-found-title {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--color-font-secundary);
+}

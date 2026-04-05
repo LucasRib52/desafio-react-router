@@ -1,0 +1,35 @@
+.products-subnav {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  height: 60px;
+  background-color: var(--color-bg-tertiary);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 0 20px;
+}
+
+.products-subnav-link {
+  color: var(--color-font-secundary);
+  font-size: 1rem;
+}
+
+.products-subnav-link.active {
+  font-weight: 700;
+}
+
+.products-content {
+  padding: 24px 0;
+}
+
+.products-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.products-list li {
+  margin-bottom: 8px;
+  color: var(--color-font-secundary);
+}
