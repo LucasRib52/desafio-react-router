@@ -1,4 +1,10 @@
-import { BrowserRouter, Navigate, Outlet, Route, Routes } from "react-router-dom";
+import {
+  BrowserRouter,
+  Navigate,
+  Outlet,
+  Route,
+  Routes,
+} from "react-router-dom";
 import Home from "./routes/Home";
 import HomeBody from "./routes/Home/HomeBody";
 import About from "./routes/Home/About";
@@ -13,17 +19,16 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />}>
-          <Route index element={<Navigate to="/home" replace />} />
+          <Route index element={<Navigate to="/home" />} />
           <Route path="home" element={<HomeBody />} />
           <Route path="about" element={<About />} />
           <Route path="products" element={<Outlet />}>
-            <Route index element={<Navigate to="computers" replace />} />
+            <Route index element={<Navigate to="computers" />} />
             <Route element={<Products />}>
               <Route path="computers" element={<Computers />} />
               <Route path="electronics" element={<Electronics />} />
               <Route path="books" element={<Books />} />
             </Route>
-            <Route path="*" element={<NotFound />} />
           </Route>
           <Route path="*" element={<NotFound />} />
         </Route>
